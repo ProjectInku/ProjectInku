@@ -1,0 +1,27 @@
+!DOCTYPE html
+html lang=en
+head
+  meta charset=UTF-8
+  titleUnder Constructiontitle
+  style
+    body {
+      background-color #f2f2f2;
+      text-align center;
+      font-family Arial, sans-serif;
+      padding-top 100px;
+    img {
+  width: 80%;
+  height: auto;
+  max-width: 800px;
+  margin-bottom: 30px;
+}
+    h1 {
+      color #333;
+    }
+  style
+head
+body
+  img src=construction.png alt=Under Construction
+  h1ΕΡΧΟΜΑΣΤΕ...h1
+body
+html
